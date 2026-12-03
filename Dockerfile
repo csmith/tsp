@@ -8,7 +8,7 @@ RUN set -eux; \
     go tool gocredits . > /notices/CREDITS; \
     mkdir -p /mounts/config;
 
-FROM ghcr.io/greboid/dockerbase/nonroot:1.20261022.0
+FROM ghcr.io/greboid/dockerbase/nonroot:1.20261105.0
 COPY --from=build /go/bin/tsp /tsp
 COPY --from=build /notices /notices
 COPY --from=build --chown=65532:65532 /mounts /
