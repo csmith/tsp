@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.3.4 - 2026-12-04
 
+- Bump Tailscale version to enable PQC handshakes
 - Fix a flood of connection errors being logged at shutdown
 - Dependency updates
 
