@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.6 - 2026-12-12
 
 - Update golang.org/x/net to 0.64.0 (GO-2026-7051)
 
